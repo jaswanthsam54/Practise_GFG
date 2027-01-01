@@ -1,0 +1,7 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/decision-making/1?selectedLang=python3">Decision Making</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 14pt;">Given two integers, <strong>n</strong> and <strong>m</strong>, check the relation between them.</span><span style="font-size: 14pt;"> Print "less" if n &lt; m, "equal" if n == m, and "greater" if n &gt; m. Print the result followed by a newline.</span></p><p><strong><span style="font-size: 18px;">Examples : <br></span></strong></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>n = 4, m = 8
+<strong>Output: </strong>less
+<strong>Explanation: </strong>4 &lt; 8 so print 'less'.</span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 8, m = 8</span>
+<span style="font-size: 18px;"><strong>Output: </strong>equal</span>
+<span style="font-size: 18px;"><strong>Explanation: </strong>8 = 8 so print 'equal'.</span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>n = 8, m = 4</span>
+<span style="font-size: 18px;"><strong>Output: </strong>greater</span>
+<span style="font-size: 18px;"><strong>Explanation: </strong>8 &gt; 4 so print 'greater</span>'.</pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Java</code>&nbsp;<code>CPP</code>&nbsp;<code>python-conditionals</code>&nbsp;<code>python</code>&nbsp;<code>JavaScript</code>&nbsp;<code>C#</code>&nbsp;
